@@ -1,0 +1,13 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+
+# WRDS/CRSP query results are licensed data: never commit
+crsp_*.csv
+data/crsp_*.csv
+
+# files the notebook generates in data/ when run locally
+data/gwz_data_csv/
+data/gwz_data_csv_2025/
+data/*.png
+data/GWZ2024_재현결과.xlsx
