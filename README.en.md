@@ -79,4 +79,4 @@ Section 1 connects to WRDS, downloads CRSP S&P 500 and value-weighted index retu
 
 ## Team
 
-양예란 · 이아름 · 조천룡 (Tianlong Zhao) — Department of FinTech, Sungkyunkwan University
+양예란 (Yeran Yang) · 이아름 (Areum Lee) · 조천룡 (Tianlong Zhao) — Department of FinTech, Sungkyunkwan University
