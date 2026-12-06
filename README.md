@@ -1,5 +1,7 @@
 # 주식 프리미엄 예측변수의 성과 재현과 2025년 확장
 
+**한국어** | [English](README.en.md)
+
 Replication of Goyal, Welch & Zafirov (2024) and an out-of-sample extension through December 2025.
 
 > Goyal, A., Welch, I., & Zafirov, A. (2024). A Comprehensive 2022 Look at the Empirical Performance of Equity Premium Prediction. *Review of Financial Studies*, 37(11), 3490–3557.
