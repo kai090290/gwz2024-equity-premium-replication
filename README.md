@@ -24,7 +24,8 @@ FIT 5020-01 금융데이터분석 Final Project (팀 프로젝트) · 성균관�
 
 ```
 .
-├── GWZ2024_replication.ipynb   # 전체 재현·확장 코드 (Colab/Jupyter)
+├── code/
+│   └── GWZ2024_replication.ipynb   # 전체 재현·확장 코드 (Colab/Jupyter)
 ├── data/                       # 입력 자료 (공개 자료)
 │   ├── Data2025.xlsx           # 저자 공개 자료: 수익률, 무위험수익률, 기존 17개 변수
 │   ├── gwz_data_csv.zip        # 신규 29개 변수의 2021년 기준 실시간(vintage) 자료
@@ -43,7 +44,7 @@ FIT 5020-01 금융데이터분석 Final Project (팀 프로젝트) · 성균관�
 
 ### Google Colab (권장)
 
-1. `GWZ2024_replication.ipynb`를 Colab에서 연다.
+1. `code/GWZ2024_replication.ipynb`를 Colab에서 연다.
 2. 입력 파일 업로드 셀에서 `data/`의 파일 6개를 모두 올린다.
 3. 위에서 아래 순서로 셀을 실행한다. 결과 Excel(`GWZ2024_재현결과.xlsx`)과 그림이 작업 폴더에 저장된다.
 
@@ -51,10 +52,10 @@ FIT 5020-01 금융데이터분석 Final Project (팀 프로젝트) · 성균관�
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook GWZ2024_replication.ipynb
+jupyter notebook code/GWZ2024_replication.ipynb
 ```
 
-저장소 최상위 폴더에서 실행하면 노트북이 `data/` 폴더를 작업 폴더로 사용하고, 결과도 같은 폴더에 저장한다.
+노트북은 저장소의 `data/` 폴더를 찾아 작업 폴더로 사용하고, 결과도 같은 폴더에 저장한다.
 
 ### CRSP 자료 (선택)
 
